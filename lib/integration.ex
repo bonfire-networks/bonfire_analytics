@@ -8,7 +8,7 @@ defmodule Bonfire.Analytics do
   alias Bonfire.Common.Utils
 
   declare_extension(
-    "Bonfire.Analytics",
+    l("Bonfire.Analytics"),
     icon: "bi:app",
     description: l("An awesome extension")
     # default_nav: [
